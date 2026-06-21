@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: LevelInZones
+## Title-ruRU: Уровни в локациях
+## Notes: Показывает рекомендуемый уровень для текущей зоны (3.3.5). | Shows recommended level for your current zone.
+## Author: SpellFire
+## Version: 1.0.0
+## SavedVariables: LevelInZonesDB
+
+LevelInZones_Data.lua
+LevelInZones.lua

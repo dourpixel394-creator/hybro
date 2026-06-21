@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{6AAF40CE-49CF-4B2A-8B30-5C743E91AC66}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SpellFire.Primer</RootNamespace>
+    <AssemblyName>Primer</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <LangVersion>8.0</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <LangVersion>8.0</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <LangVersion>8.0</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <LangVersion>8.0</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateResourceUsePreserializedResources>true</GenerateResourceUsePreserializedResources>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>SpellFire.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EasyHook, Version=2.7.7097.0, Culture=neutral, PublicKeyToken=4b580fca19d0b0c5, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\EasyHook.2.7.7097\lib\net40\EasyHook.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Newtonsoft.Json.12.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Remoting" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Resources.Extensions" Condition="Exists('$(ProjectDir)lib\System.Resources.Extensions.dll')">
+      <HintPath>lib\System.Resources.Extensions.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Memory" Condition="Exists('$(ProjectDir)lib\System.Memory.dll')">
+      <HintPath>lib\System.Memory.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Gui\ProcessEntry.cs" />
+    <Compile Include="Gui\RadarCanvas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Client.cs" />
+    <Compile Include="Gui\SolutionTypeEntry.cs" />
+    <Compile Include="Launcher.cs" />
+    <Compile Include="Solutions\MachineLearning\DpsOptimizationDeepQLearn.cs" />
+    <Compile Include="Navigation\AmeisenNavClient.cs" />
+    <Compile Include="Navigation\NavServerProcessWarmup.cs" />
+    <Compile Include="Solutions\MboxSolution.cs" />
+    <Compile Include="Solutions\AutoLooter.cs" />
+    <Compile Include="Solutions\BalanceDruidFarm.cs" />
+    <Compile Include="Solutions\Disenchanter.cs" />
+    <Compile Include="Solutions\Fishing.cs" />
+    <Compile Include="Gui\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gui\MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Solutions\MachineLearning\DpsOptimizationQLearn.cs" />
+    <Compile Include="Solutions\RuntimeTacticsStore.cs" />
+    <Compile Include="GameObject.cs" />
+    <Compile Include="GameObjectManager.cs" />
+    <Compile Include="MemoryMappedObject.cs" />
+    <Compile Include="Primer.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Solutions\Mbox\ProdV2\Behaviours\GenericGroupManager.cs" />
+    <Compile Include="Solutions\Mbox\ProdV2\Behaviours\PitOfSaron.cs" />
+    <Compile Include="Solutions\Mbox\ProdV2\Druid.cs" />
+    <Compile Include="Solutions\Mbox\ProdV2\Hunter.cs" />
+    <Compile Include="Solutions\Mbox\ProdV2\Paladin.cs" />
+    <Compile Include="Solutions\Mbox\ProdV2\PriestV2.cs" />
+    <Compile Include="Solutions\Mbox\ProdV2\ProdMboxV2.cs" />
+    <Compile Include="Solutions\Mbox\ProdV2\Rogue.cs" />
+    <Compile Include="BehaviourTree.cs" />
+    <Compile Include="Solutions\Mbox\ProdV2\Behaviours\TrialOfTheChampion.cs" />
+    <Compile Include="Solutions\Mbox\ProdV2\Shaman.cs" />
+    <Compile Include="Solutions\Mbox\ProdV2\Warlock.cs" />
+    <Compile Include="Solutions\Mbox\ProdV2\Warrior.cs" />
+    <Compile Include="Solutions\Mbox\Prod\DeathKnight.cs" />
+    <Compile Include="Solutions\Mbox\Prod\Druid.cs" />
+    <Compile Include="Solutions\Mbox\Prod\Mage.cs" />
+    <Compile Include="Solutions\Mbox\Prod\Paladin.cs" />
+    <Compile Include="Solutions\Mbox\Prod\Priest.cs" />
+    <Compile Include="Solutions\Mbox\Prod\ProdMbox.cs" />
+    <Compile Include="Solutions\Mbox\Prod\Shaman.cs" />
+    <Compile Include="Solutions\NavigationTest.cs" />
+    <Compile Include="Solutions\LearningTelemetry.cs" />
+    <Compile Include="Solutions\CombatEventsJsonl.cs" />
+    <Compile Include="Solutions\CombatEventsCombatLogBridge.cs" />
+    <Compile Include="Solutions\CombatSpellLosBridge.cs" />
+    <Compile Include="Solutions\CombatEventsPlayerLoadout.cs" />
+    <Compile Include="Solutions\WarlockServices\CombatContextualBandit.cs" />
+    <Compile Include="Solutions\WarlockServices\ActionScheduler.cs" />
+    <Compile Include="Solutions\WarlockServices\LevelingHotspot.cs" />
+    <Compile Include="Solutions\WarlockServices\WarlockNavigationCallbacks.cs" />
+    <Compile Include="Solutions\WarlockServices\WarlockNavigationService.cs" />
+    <Compile Include="Solutions\WarlockServices\WarlockTargetingCallbacks.cs" />
+    <Compile Include="Solutions\WarlockServices\WarlockTargetingService.cs" />
+    <Compile Include="Solutions\WarlockServices\WarlockRotationDotTracker.cs" />
+    <Compile Include="Solutions\WarlockServices\WarlockActionBarReader.cs" />
+    <Compile Include="Solutions\WarlockServices\WarlockActionBarSlotResolver.cs" />
+    <Compile Include="Solutions\WarlockServices\WarlockActionScoreEvaluator.cs" />
+    <Compile Include="Solutions\WarlockServices\WarlockLearningService.cs" />
+    <Compile Include="Solutions\WarlockServices\WarlockLearningService.BanditAndModel.cs">
+      <DependentUpon>WarlockLearningService.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Solutions\NearestTargetInteractSolution.cs" />
+    <Compile Include="Solutions\NearestTargetInteractWork.cs">
+      <DependentUpon>NearestTargetInteractSolution.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Solutions\NearestTargetInteractWork.WarlockServicesWiring.cs">
+      <DependentUpon>NearestTargetInteractWork.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Solutions\NearestTargetInteractWork.Targeting.cs">
+      <DependentUpon>NearestTargetInteractWork.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Solutions\NearestTargetInteractWork.WarlockCombat.cs">
+      <DependentUpon>NearestTargetInteractWork.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Solutions\NearestTargetInteractWork.WarlockRotation.cs">
+      <DependentUpon>NearestTargetInteractWork.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Solutions\NearestTargetInteractWork.DeathCorpse.cs">
+      <DependentUpon>NearestTargetInteractWork.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Solutions\Solution.cs" />
+    <Compile Include="Solutions\Morpher.cs" />
+    <Compile Include="Solutions\PacketManip.cs" />
+    <Compile Include="Solutions\Mbox\TestMboxSln.cs" />
+    <Compile Include="Solutions\UnholyDK.cs" />
+    <Compile Include="Solutions\WaypointMapper.cs" />
+    <EmbeddedResource Include="Gui\MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="Scripts\Util.lua" />
+    <None Include="Scripts\Disenchant.lua" />
+    <None Include="Scripts\Login.lua" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <!-- Репозиторий: SpellFire/Primer/ → корень на два уровня вверх. Копия в bin\Debug|Release для ярлыков и запуска без ручного копирования. -->
+  <ItemGroup>
+    <None Include="$(ProjectDir)..\..\config.json" Condition="Exists('$(ProjectDir)..\..\config.json')">
+      <Link>config.json</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="$(ProjectDir)..\..\Resources\config.json" Condition="!Exists('$(ProjectDir)..\..\config.json')">
+      <Link>config.json</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Well\Well.csproj">
+      <Project>{08e71c05-f662-46d2-8f21-7f11c1ecf220}</Project>
+      <Name>Well</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="lib\System.Resources.Extensions.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="lib\System.Memory.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="lib\System.Buffers.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="lib\System.Runtime.CompilerServices.Unsafe.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="lib\System.Numerics.Vectors.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="EasyHook32.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="EasyHook32Svc.exe">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="EasyHook64.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="EasyHook64Svc.exe">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="EasyLoad32.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="EasyLoad64.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SpellFire.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.6.1">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.6.1 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>XCOPY "$(ProjectDir)\Scripts" "$(TargetDir)\Scripts\" /S /Y</PostBuildEvent>
+  </PropertyGroup>
+</Project>

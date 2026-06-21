@@ -1,0 +1,60 @@
+# --- Сборка .NET (Primer, Well) ---
+[Bb]in/
+[Oo]bj/
+**/[Bb]in/
+**/[Oo]bj/
+
+# JetBrains / Rider
+.idea/
+
+# Visual Studio / ReSharper
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.dotCover
+
+# NuGet (восстанавливается через `nuget restore` / `msbuild /t:restore`)
+packages/
+
+# C++ (Scryer) — выходы рядом с vcxproj
+SpellFire/Scryer/Release/
+SpellFire/Scryer/Debug/
+SpellFire/Scryer/x64/
+SpellFire/Scryer/Win32/
+
+# Случайная вложенная папка вывода (не исходники)
+SpellFire/Scryer/Scryer/
+
+# Recast/Detour: примеры могут плодить бинарники
+SpellFire/Scryer/recastnavigation/RecastDemo/Bin/
+SpellFire/Scryer/recastnavigation/RecastDemo/Build/
+SpellFire/Scryer/recastnavigation/**/Build/
+
+# Логи / датасеты / телеметрия (в т.ч. logs/<subdir>/ для A/B)
+**/logs/
+*.log
+**/*.log
+**/combat_dataset.jsonl
+**/combat_bandit.json
+**/learning_telemetry.jsonl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.py[cod]
+
+# Временные/ОС
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Локальные копии конфига (если дублируют Resources) — раскомментируй при необходимости
+# /config.json
+.aider*

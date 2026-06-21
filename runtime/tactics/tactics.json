@@ -1,0 +1,21 @@
+{
+  "version": "2026-05-10.1",
+  "updatedAtUtc": "2026-05-10T14:44:00Z",
+  "defaults": {
+    "rotation": [
+      "corruption",
+      "immolate",
+      "shadow_bolt"
+    ],
+    "engageDistance": 26,
+    "disengageDistance": 33,
+    "dotPolicy": "safe"
+  },
+  "byMobEntry": {},
+  "byMobNameContains": [],
+  "safety": {
+    "panicHpPct": 32,
+    "maxHostilesBeforeRetreat": 3,
+    "forbidRecklessPull": true
+  }
+}

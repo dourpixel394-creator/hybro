@@ -1,0 +1,602 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Threading;
+using SpellFire.Well.Controller;
+using SpellFire.Well.Model;
+using SpellFire.Well.Util;
+
+namespace SpellFire.Primer.Solutions
+{
+	/// <summary>
+	/// Fishbot v8 — детекция поклёвки по изменению байтов поплавка (AnimProgress / Bytes).
+	/// </summary>
+	public class Fishing : Solution
+	{
+		public const string Version = "v8";
+
+		private static readonly HashSet<int> KnownFishingPoleItemIds = new HashSet<int>
+		{
+			6256, 6365, 6366, 6367, 25978, 44050, 45991, 45992, 45858, 84660, 84661,
+			84664, 84665, 84666, 84663, 84662, 46338, 46339, 46340, 46341, 45859, 68665,
+		};
+		private static readonly string KnownFishingPoleIdsLuaTable =
+			"{" + string.Join(",", KnownFishingPoleItemIds.Select(id => $"[{id}]=true")) + "}";
+		private static readonly uint[] KnownBobberEntryIds = { 35591u, 72106u, 356u, 361u };
+
+		private HashSet<long> preCastGuids = new HashSet<long>();
+		private ControlInterface ci;
+		private string logFilePath;
+		private int casts;
+		private int fishCaught;
+		private int failedCasts;
+		private bool poleChecked;
+		private DateTime lastCast = DateTime.MinValue;
+		private DateTime lastDiagLog = DateTime.MinValue;
+		private int tickCount;
+		private bool waitingForNewObjects;
+		private bool monitoringBobber;
+		private long currentBobberGuid;
+		private IntPtr currentBobberAddr;
+		private int interactAttempts;
+		private int scanCount;
+		private byte[] lastBobberState = null;
+		private DateTime bobberFoundTime = DateTime.MinValue;
+		private DateTime lastInteractAttempt = DateTime.MinValue;
+		private DateTime lastStateChange = DateTime.MinValue;
+
+		public Fishing(Client client) : base(client)
+		{
+			string logDir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "logs");
+			Directory.CreateDirectory(logDir);
+			logFilePath = Path.Combine(logDir, "fishing.log");
+			Log("=== Fishing v8 (AnimProgress/Bytes bite detection) запущен ===");
+
+			ci = client.ControlInterface;
+			this.Active = true;
+		}
+
+		public override void Tick()
+		{
+			Thread.Sleep(300);
+			tickCount++;
+
+			if (!me.GetObjectMgrAndPlayer())
+				return;
+			if (me.Player == null || me.Player.Health <= 0)
+				return;
+
+			// ------ Шаг 0: проверка удочки ------
+			if (!poleChecked)
+			{
+				if (!HasFishingPoleEquipped())
+				{
+					int poleId = FindFishingPoleInBags();
+					if (poleId > 0)
+					{
+						EquipFishingPole(poleId);
+						Log("Экипирую удочку");
+						return;
+					}
+					Log("НЕТ УДОЧКИ!");
+					Active = false;
+					return;
+				}
+				poleChecked = true;
+				Log("Удочка экипирована");
+				return;
+			}
+
+			if (me.Player.IsCastingOrChanneling())
+			{
+				if (waitingForNewObjects && (DateTime.UtcNow - lastCast).TotalSeconds > 0.8)
+				{
+					ScanForNewObjects();
+				}
+				return;
+			}
+			if (me.Player.IsMoving())
+				return;
+
+			// ------ Диагностика каждые 15 сек ------
+			if ((DateTime.UtcNow - lastDiagLog).TotalSeconds >= 15.0)
+			{
+				lastDiagLog = DateTime.UtcNow;
+				RunDiagnostics();
+			}
+
+			// ====== РЕЖИМ: мониторинг поплавка ======
+			if (monitoringBobber)
+			{
+				double sinceFound = (DateTime.UtcNow - bobberFoundTime).TotalSeconds;
+
+				// Таймаут 30 секунд
+				if (sinceFound > 30.0)
+				{
+					Log($"Таймаут 30с — поклёвки нет. failedCasts++");
+					monitoringBobber = false;
+					failedCasts++;
+					CastFishing();
+					return;
+				}
+
+				// Проверяем, жив ли ещё поплавок
+				bool bobberAlive = IsBobberAlive(currentBobberGuid);
+
+				if (!bobberAlive)
+				{
+					// Поплавок исчез — проверяем была ли недавняя активность (поклёвка)
+					double sinceLastInteract = (DateTime.UtcNow - lastInteractAttempt).TotalSeconds;
+					double sinceLastChange = (DateTime.UtcNow - lastStateChange).TotalSeconds;
+
+					if (interactAttempts > 0 && sinceLastInteract < 3.0)
+					{
+						fishCaught++;
+						Log($"Поплавок исчез после Interact — рыба #{fishCaught} поймана! (interactAttempts={interactAttempts}, sinceLastInteract={sinceLastInteract:F1}s)");
+					}
+					else if (sinceLastChange > 0 && sinceLastChange < 5.0)
+					{
+						fishCaught++;
+						Log($"Поплавок исчез после изменения состояния — похоже на улов #{fishCaught} (sinceLastChange={sinceLastChange:F1}s)");
+					}
+					else
+					{
+						failedCasts++;
+						Log($"Поплавок исчез БЕЗ поклёвки (деспавн). failedCasts={failedCasts}");
+					}
+
+					monitoringBobber = false;
+					currentBobberGuid = 0;
+					currentBobberAddr = IntPtr.Zero;
+					lastBobberState = null;
+					RandomSleep(1200, 2000);
+					CastFishing();
+					return;
+				}
+
+				// Читаем состояние поплавка — ищем изменения (поклёвка = splash animation)
+				bool biteDetected = CheckBobberState(currentBobberAddr);
+
+				if (biteDetected)
+				{
+					Log($"!!! ПОКЛЁВКА ОБНАРУЖЕНА !!! Изменение байтов поплавка — вызываю InteractUnit");
+					DoInteract(currentBobberGuid);
+					lastInteractAttempt = DateTime.UtcNow;
+					lastStateChange = DateTime.UtcNow;
+					interactAttempts++;
+					// Ждём исчезновения поплавка (улов)
+					return;
+				}
+
+				// Периодический InteractUnit на всякий случай (каждые 2с)
+				if ((DateTime.UtcNow - lastInteractAttempt).TotalSeconds >= 2.0)
+				{
+					Log($"  Interact фолбэк #{interactAttempts + 1} (прошло {sinceFound:F1}с)...");
+					DoInteract(currentBobberGuid);
+					lastInteractAttempt = DateTime.UtcNow;
+					interactAttempts++;
+				}
+
+				return;
+			}
+
+			// ====== РЕЖИМ: ожидание нового поплавка ======
+			if (waitingForNewObjects)
+			{
+				double sinceCast = (DateTime.UtcNow - lastCast).TotalSeconds;
+
+				if (sinceCast > 1.0)
+				{
+					ScanForNewObjects();
+				}
+
+				if (sinceCast > 6.0 && !monitoringBobber)
+				{
+					Log($"Поплавок не найден за 6с. Повторный заброс.");
+					waitingForNewObjects = false;
+					failedCasts++;
+					CastFishing();
+				}
+				return;
+			}
+
+			// ====== Фолбэк: старые методы поиска ======
+			double sinceLastCast = (DateTime.UtcNow - lastCast).TotalSeconds;
+
+			(IntPtr addr, long guid) = FindBobberByMemory();
+			if (guid != 0)
+			{
+				Log($"Найден поплавок (скан OM) GUID={guid} addr=0x{addr.ToInt64():X}");
+				StartMonitoring(guid, addr);
+				return;
+			}
+
+			if (sinceLastCast > 10.0 || lastCast == DateTime.MinValue)
+			{
+				CastFishing();
+			}
+		}
+
+		// ====== Детекция поклёвки по байтам поплавка ======
+
+		/// <summary>
+		/// Читает состояние поплавка (0xF0-0x110) и сравнивает с предыдущим.
+		/// Возвращает true если обнаружено изменение (поклёвка).
+		/// </summary>
+		private bool CheckBobberState(IntPtr addr)
+		{
+			if (addr == IntPtr.Zero) return false;
+
+			try
+			{
+				// Читаем блок байтов: 0xE0 - 0x114 (52 байта)
+				// В этом диапазоне находятся AnimProgress, Bytes, и другие поля состояния
+				int readLen = 64;
+				byte[] current = me.Memory.Read(addr + 0xE0, readLen);
+
+				if (lastBobberState == null)
+				{
+					// Первое чтение — сохраняем эталон
+					lastBobberState = current;
+					LogBobberState(current, "INIT");
+					return false;
+				}
+
+				if (lastBobberState.Length != current.Length)
+				{
+					lastBobberState = current;
+					return false;
+				}
+
+				// Сравниваем побайтово
+				bool changed = false;
+				var diffs = new List<string>();
+				for (int i = 0; i < current.Length; i++)
+				{
+					if (current[i] != lastBobberState[i])
+					{
+						changed = true;
+						int offset = 0xE0 + i;
+						diffs.Add($"  +0x{offset:X2}: {lastBobberState[i]:X2} -> {current[i]:X2}");
+					}
+				}
+
+				if (changed)
+				{
+					Log($">>> STATE CHANGE DETECTED at 0x{addr.ToInt64():X}:");
+					foreach (string d in diffs)
+						Log(d);
+					LogBobberState(current, "AFTER_CHANGE");
+					lastBobberState = current;
+					return true;
+				}
+
+				lastBobberState = current;
+			}
+			catch (Exception ex)
+			{
+				Log($"CheckBobberState error: {ex.Message}");
+			}
+			return false;
+		}
+
+		private void LogBobberState(byte[] state, string label)
+		{
+			if (state == null) return;
+			System.Text.StringBuilder sb = new System.Text.StringBuilder();
+			sb.Append($"  [{label}] Bobber state (0xE0-0x11F): ");
+			for (int i = 0; i < state.Length; i++)
+			{
+				if (i % 16 == 0) sb.Append("\n    ");
+				sb.Append($"{state[i]:X2} ");
+			}
+			Log(sb.ToString());
+		}
+
+		// ====== Поиск поплавка через ObjectManager ======
+
+		private (IntPtr addr, long guid) FindBobberByMemory()
+		{
+			try
+			{
+				foreach (GameObject go in me.ObjectManager)
+				{
+					if (go == null || go.GetAddress() == IntPtr.Zero) continue;
+					IntPtr addr = go.GetAddress();
+
+					// Проверка через CastingSpellId (0xA6C)
+					try
+					{
+						int spellId = me.Memory.ReadInt32(addr + 0xA6C);
+						if (spellId == 7620)
+							return (addr, go.GUID);
+					}
+					catch { }
+
+					// Проверка через EntryID + rawType
+					try
+					{
+						int rawType = BitConverter.ToInt32(me.Memory.Read(addr + 0x14, 4), 0);
+						if (rawType == 5 || rawType == 6 || rawType == 8 || rawType == 17)
+						{
+							uint entry = TryReadEntryId(go);
+							if (KnownBobberEntryIds.Contains(entry) || entry == 35591)
+								return (addr, go.GUID);
+						}
+					}
+					catch { }
+				}
+			}
+			catch { }
+			return (IntPtr.Zero, 0);
+		}
+
+		private void ScanForNewObjects()
+		{
+			scanCount++;
+			try
+			{
+				foreach (GameObject go in me.ObjectManager)
+				{
+					if (go == null || go.GetAddress() == IntPtr.Zero) continue;
+
+					if (!preCastGuids.Contains(go.GUID))
+					{
+						IntPtr addr = go.GetAddress();
+						int rawType = -1;
+						try { rawType = BitConverter.ToInt32(me.Memory.Read(addr + 0x14, 4), 0); } catch { }
+						uint entry = TryReadEntryId(go);
+
+						Log($"  NEW OBJ: guid={go.GUID} rawType={rawType} entry={entry}");
+
+						bool looksLikeBobber = (rawType == 5 || rawType == 6 || rawType == 8 || rawType == 17) &&
+							(KnownBobberEntryIds.Contains(entry) || entry == 35591);
+
+						if (looksLikeBobber)
+						{
+							Log($">>> BOBBER DETECTED! guid={go.GUID} entry={entry} rawType={rawType}");
+							StartMonitoring(go.GUID, addr);
+							return;
+						}
+					}
+				}
+			}
+			catch (Exception ex) { Log($"ScanForNewObjects error: {ex.Message}"); }
+		}
+
+		// ====== Мониторинг ======
+
+		private void StartMonitoring(long guid, IntPtr addr)
+		{
+			monitoringBobber = true;
+			currentBobberGuid = guid;
+			currentBobberAddr = addr;
+			bobberFoundTime = DateTime.UtcNow;
+			interactAttempts = 0;
+			lastInteractAttempt = DateTime.MinValue;
+			lastBobberState = null;
+			lastStateChange = DateTime.MinValue;
+			waitingForNewObjects = false;
+			Log($"=== НАЧАЛ МОНИТОРИНГ поплавка GUID={guid} addr=0x{addr.ToInt64():X} ===");
+		}
+
+		private bool IsBobberAlive(long guid)
+		{
+			if (guid == 0) return false;
+			try
+			{
+				foreach (GameObject go in me.ObjectManager)
+				{
+					if (go != null && go.GUID == guid)
+					{
+						currentBobberAddr = go.GetAddress();
+						return true;
+					}
+				}
+			}
+			catch { }
+			return false;
+		}
+
+		// ====== Interact ======
+
+		private void DoInteract(long bobberGuid)
+		{
+			try
+			{
+				me.Memory.Write(IntPtr.Zero + Offset.MouseoverGUID, BitConverter.GetBytes(bobberGuid));
+				ci.remoteControl.FrameScript__Execute("InteractUnit('mouseover')", 0, 0);
+				Log($"  InteractUnit OK guid={bobberGuid}");
+			}
+			catch (Exception ex) { Log($"  InteractUnit error: {ex.Message}"); }
+		}
+
+		private void CastFishing()
+		{
+			double sinceLast = (DateTime.UtcNow - lastCast).TotalSeconds;
+			if (sinceLast < 2.0) return;
+			if (me.Player.IsCastingOrChanneling() || me.Player.IsMoving() || me.Player.IsInCombat()) return;
+
+			monitoringBobber = false;
+			currentBobberGuid = 0;
+			currentBobberAddr = IntPtr.Zero;
+			lastBobberState = null;
+			waitingForNewObjects = true;
+			scanCount = 0;
+			preCastGuids = TakeGuidSnapshot();
+
+			Log($"Pre-cast snapshot: {preCastGuids.Count} GUIDs, заброс #{casts + 1}");
+
+			string spellName = me.ExecLuaAndGetResult("sf_fn = GetSpellInfo(7620) or ''", "sf_fn");
+			if (!string.IsNullOrEmpty(spellName?.Trim()))
+			{
+				Log($"Каст: {spellName.Trim()}");
+				me.ExecLua($"CastSpellByName(\"{EscapeLuaString(spellName.Trim())}\")");
+			}
+			else
+			{
+				Log("Каст: CastSpell(7620)");
+				me.ExecLua("CastSpell(7620, 'book')");
+			}
+
+			lastCast = DateTime.UtcNow;
+			casts++;
+		}
+
+		// ====== GUID Snapshot ======
+
+		private HashSet<long> TakeGuidSnapshot()
+		{
+			var guids = new HashSet<long>();
+			try
+			{
+				foreach (GameObject go in me.ObjectManager)
+				{
+					if (go != null && go.GetAddress() != IntPtr.Zero)
+						guids.Add(go.GUID);
+				}
+			}
+			catch { }
+			return guids;
+		}
+
+		// ====== Entry ID ======
+
+		private uint TryReadEntryId(GameObject go)
+		{
+			if (go == null || go.GetAddress() == IntPtr.Zero) return 0;
+			IntPtr addr = go.GetAddress();
+			try
+			{
+				IntPtr unitInfo = me.Memory.ReadPointer32(addr + 0x8);
+				if (unitInfo != IntPtr.Zero)
+				{
+					uint eid = (uint)me.Memory.ReadInt32(unitInfo + 0x0);
+					if (eid > 0 && eid < 1000000) return eid;
+				}
+			}
+			catch { }
+			return go.EntryID;
+		}
+
+		// ====== Диагностика ======
+
+		private void RunDiagnostics()
+		{
+			Log($"--- ДИАГНОСТИКА v8 (tick={tickCount}, casts={casts}, caught={fishCaught}, failed={failedCasts}) ---");
+
+			string api = me.ExecLuaAndGetResult(@"
+sf_api = ''
+if CastSpellByName then sf_api = sf_api .. 'CSBN ' end
+if GetSpellInfo then sf_api = sf_api .. 'GSI ' end
+if InteractUnit then sf_api = sf_api .. 'IU ' end
+", "sf_api");
+			Log($"  Lua: [{api?.Trim() ?? "NONE"}]");
+
+			if (monitoringBobber)
+				Log($"  Мониторинг: guid={currentBobberGuid}, addr=0x{currentBobberAddr.ToInt64():X}, interactAttempts={interactAttempts}, прошло={(DateTime.UtcNow - bobberFoundTime).TotalSeconds:F1}с");
+		}
+
+		// ====== Pole logic ======
+
+		private bool HasFishingPoleEquipped()
+		{
+			try
+			{
+				int mainHandId = ParseInt(me.ExecLuaAndGetResult(@"
+local link = GetInventoryItemLink('player', 16)
+if not link then sf_mh = 0 return end
+sf_mh = tonumber(string.match(link, 'item:(%d+)')) or 0
+", "sf_mh"), 0);
+
+				if (IsFishingPoleItemId(mainHandId)) return true;
+				if (mainHandId > 0)
+				{
+					string name = me.ExecLuaAndGetResult($"sf_mhn = GetItemInfo({mainHandId}) or ''", "sf_mhn");
+					if (NameLooksLikePole(name)) return true;
+				}
+				return false;
+			}
+			catch { return false; }
+		}
+
+		private int FindFishingPoleInBags()
+		{
+			try
+			{
+				string result = me.ExecLuaAndGetResult(
+					"local SF_POLES = " + KnownFishingPoleIdsLuaTable + @"
+sf_po = '0|0|0'
+for bag = 0, 4 do
+  local slots = GetContainerNumSlots(bag)
+  if slots and slots > 0 then
+    for slot = 1, slots do
+      local id = GetContainerItemID(bag, slot)
+      if id and id > 0 then
+        if SF_POLES[id] then sf_po = id .. '|' .. bag .. '|' .. slot break end
+        local name = GetItemInfo(id) or ''
+        if string.find(string.lower(name), 'fish') or string.find(string.lower(name), 'pole') or string.find(string.lower(name), 'ловл') then
+          sf_po = id .. '|' .. bag .. '|' .. slot break
+        end
+      end
+    end
+  end
+  if sf_po ~= '0|0|0' then break end
+end", "sf_po");
+
+				string[] parts = (result ?? "0|0|0").Split('|');
+				if (parts.Length >= 1 && int.TryParse(parts[0].Trim(), out int id) && id > 0)
+					return id;
+			}
+			catch (Exception ex) { Log($"FindPole: {ex.Message}"); }
+			return 0;
+		}
+
+		private void EquipFishingPole(int itemId)
+		{
+			try
+			{
+				me.ExecLua($@"
+for bag = 0, 4 do
+  local slots = GetContainerNumSlots(bag) or 0
+  for slot = 1, slots do
+    if GetContainerItemID(bag, slot) == {itemId} then
+      PickupContainerItem(bag, slot) EquipCursorItem(16) return
+    end
+  end
+end");
+				Thread.Sleep(1500);
+			}
+			catch (Exception ex) { Log($"EquipPole: {ex.Message}"); }
+		}
+
+		private static bool IsFishingPoleItemId(int id) => id > 0 && KnownFishingPoleItemIds.Contains(id);
+		private static bool NameLooksLikePole(string n)
+		{
+			if (string.IsNullOrWhiteSpace(n)) return false;
+			string l = n.ToLowerInvariant();
+			return l.Contains("fish") || l.Contains("pole") || l.Contains("ловл") || l.Contains("удоч");
+		}
+
+		// ====== Utils ======
+
+		private static int ParseInt(string s, int fb) => int.TryParse(s?.Trim(), out int v) ? v : fb;
+		private static string EscapeLuaString(string s) => (s ?? "").Replace("\\", "\\\\").Replace("\"", "\\\"");
+		private void RandomSleep(int minMs, int maxMs) => Thread.Sleep(SFUtil.RandomGenerator.Next(minMs, maxMs));
+
+		private void Log(string message)
+		{
+			string line = $"[{DateTime.Now:HH:mm:ss}] {message}";
+			Console.WriteLine("[Fishing] " + message);
+			try { File.AppendAllText(logFilePath, line + Environment.NewLine); } catch { }
+		}
+
+		public override void Dispose()
+		{
+			Active = false;
+			double sr = casts > 0 ? (double)fishCaught / casts * 100.0 : 0.0;
+			Log($"=== END: casts={casts}, caught={fishCaught}, failed={failedCasts}, rate={sr:F1}% ===");
+		}
+	}
+}

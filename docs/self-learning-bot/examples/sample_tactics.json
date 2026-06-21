@@ -1,0 +1,32 @@
+{
+  "version": "2026-05-10.1",
+  "updatedAtUtc": "2026-05-10T15:00:00Z",
+  "defaults": {
+    "rotation": ["corruption", "immolate", "shadow_bolt"],
+    "engageDistance": 26,
+    "disengageDistance": 33,
+    "dotPolicy": "safe"
+  },
+  "byMobEntry": {
+    "525": {
+      "rotation": ["corruption", "shadow_bolt"],
+      "preferredDistance": 22,
+      "notes": "Fast melee mob: keep shorter opener."
+    }
+  },
+  "byMobNameContains": [
+    {
+      "nameContains": "Defias",
+      "rule": {
+        "rotation": ["corruption", "immolate", "fear", "shadow_bolt"],
+        "preferredDistance": 24
+      }
+    }
+  ],
+  "safety": {
+    "panicHpPct": 32,
+    "maxHostilesBeforeRetreat": 3,
+    "forbidRecklessPull": true
+  }
+}
+

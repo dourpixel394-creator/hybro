@@ -1,0 +1,115 @@
+{
+	"global": {
+		"wowDir": "X:/path/to/World of Warcraft 3.3.5a",
+		"luaPlugFunctionName": "myluacb",
+		"dllName": "RandomDLL.dll",
+		"mmapsDirPath": "C:/Hybro/hybrobeta/SpellFire2/tools/AmeisenNavigation/mmaps",
+		"navServerHost": "127.0.0.1",
+		"navServerPort": 47110,
+		"navServerExePath": "C:/Hybro/hybrobeta/SpellFire2/tools/AmeisenNavigation/AmeisenNavigationServer.exe",
+		"navServerAutoStart": true,
+		"warlockCombatLearning": {
+			"info": "Contextual bandit, combat_model.json, combat_dataset.jsonl, learning_telemetry РІР‚вЂќ NearestTargetInteractSolution + Warlock. Bar 1..12: Р Р†РЎвЂ№РЎР‚Р С•Р Р†Р Р…РЎРЏР в„– Life Tap, DoT, SB, Fear Р С—Р С•Р Т‘ РЎРѓР В»Р С•РЎвЂљРЎвЂ№.",
+			"autoDiscoverActionBarSlots": true,
+			"slotDemonSkin": 1,
+			"slotAttack": 2,
+			"slotLifeTap": 2,
+			"slotCoa": 3,
+			"slotCorruption": 4,
+			"slotImmolate": 5,
+			"slotShadowBolt": 6,
+			"offensiveSlots": [3, 4, 5, 6],
+			"slotFear": 7,
+			"slotCow": 8,
+			"slotSummonVoidwalker": 9,
+			"summonVoidwalkerAfterResurrect": true,
+			"petDefensiveModeAfterResurrect": true,
+			"extraDangerousCastSpellIds": [],
+			"rangedEngageDistance": 28,
+			"rangedDisengageDistance": 33,
+			"preferredRangedDistance": 21,
+			"tooCloseDistance": 11.5,
+			"noKiteMeleeDistance": 9,
+			"kiteStartDistance": 14,
+			"kiteStepDistance": 8,
+			"dangerLosExtraStep": 2,
+			"coaDurationSec": 24,
+			"corruptionDurationSec": 18,
+			"immolateDurationSec": 15,
+			"dotUrgencyWindowSec": 4,
+			"dotUrgencyScoreBonus": 12,
+			"manaProjectedLowManaPct": 22,
+			"lifeTapScoreBonusFromLowManaProjected": 10,
+			"packHostilesForFearBonus": 3,
+			"packFearScoreBonus": 8,
+			"packRetabMinHostiles": 3,
+			"packRetabCooldownMs": 2800,
+			"deduplicateBanditStepsPerEpisode": true,
+			"ttkShortSec": 8.5,
+			"shortTtkLowTargetHp": 42,
+			"shortTtkVeryLowTargetHp": 30,
+			"shortTtkLowManaThreshold": 24,
+			"banditRewardTtkFastSec": 6,
+			"banditRewardTtkGoodSec": 12,
+			"banditRewardTtkSlowSec": 28,
+			"banditRewardTtkVerySlowSec": 38,
+			"banditFastKillLowIncomingDpsMax": 1.2,
+			"banditFastKillTtkMaxSec": 15,
+			"banditFastKillSuccessBonus": 0.06,
+			"banditStallSingleTargetTtkSec": 90,
+			"banditStallSuccessPenalty": 0.08,
+			"banditPeakHostilesForStallCheck": 2,
+			"combatLogSubdirectory": null,
+			"solutionTickDelayMs": 8,
+			"solutionTickJitterMaxMs": 24,
+			"verifyDotCastsWithLua": true,
+			"verifyDotCastDelayMs": 60,
+			"kiteStrafeAngleDeg": 16,
+			"dangerStrafeAngleDeg": 38,
+			"kiteUseDeterministicStrafe": true,
+			"multiDotEnabled": true,
+			"multiDotMinHostiles": 2,
+			"multiDotMaxAppliesPerRotationTick": 1,
+			"multiDotRangedYards": 28,
+			"multiDotAfterMainHasCorruption": true,
+			"multiDotApplyCoaOnAdds": false,
+			"multiDotApplyCorruptionOnAdds": true,
+			"multiDotMinPlayerHealthPct": 22,
+			"multiDotMinPlayerManaPct": 14
+		}
+	},
+
+	"presets": [
+		{
+			"id": "solo",
+			"clients": [
+				{
+					"login": "YourLoginX",
+					"password": "YourPasswordX",
+					"character": "YourCharacterX",
+					"gameConfig": "X:/path/to/World of Warcraft 3.3.5a/WTF/Config_preset_X.wtf",
+					"solution": "SpellFire.Primer.Solutions.NearestTargetInteractSolution"
+				}
+			]
+		},
+		{
+			"id": "multiboxing",
+			"clients": [
+				{
+					"login": "YourLoginX",
+					"password": "YourPasswordX",
+					"character": "YourCharacterX",
+					"gameConfig": "X:/path/to/World of Warcraft 3.3.5a/WTF/Config_preset_X.wtf",
+					"solution": "SpellFire.Primer.Solutions.YourMasterMboxSolution"
+				},
+				{
+					"login": "YourLoginY",
+					"password": "YourPasswordY",
+					"character": "YourCharacterY",
+					"gameConfig": "X:/path/to/World of Warcraft 3.3.5a/WTF/Config_preset_Y.wtf",
+					"solution": "SpellFire.Primer.Solutions.YourMasterMboxSolution+SlaveInnerClass"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "spellfire/combat_event.schema.json",
+  "title": "CombatEvent",
+  "type": "object",
+  "required": ["tsUtc", "sessionId", "event", "player"],
+  "properties": {
+    "tsUtc": { "type": "string", "format": "date-time" },
+    "sessionId": { "type": "string", "minLength": 1 },
+    "event": {
+      "type": "string",
+      "enum": [
+        "combat_start",
+        "combat_tick",
+        "spell_cast",
+        "damage_in",
+        "damage_out",
+        "target_switch",
+        "combat_end",
+        "death",
+        "player_loadout"
+      ]
+    },
+    "zone": { "type": "string" },
+    "mapId": { "type": "integer" },
+    "pos": {
+      "type": "object",
+      "required": ["x", "y", "z"],
+      "properties": {
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "z": { "type": "number" }
+      },
+      "additionalProperties": false
+    },
+    "player": {
+      "type": "object",
+      "required": ["hpPct", "manaPct", "inCombat"],
+      "properties": {
+        "hpPct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "manaPct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "inCombat": { "type": "boolean" },
+        "isMoving": { "type": "boolean" },
+        "class": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "target": {
+      "type": ["object", "null"],
+      "properties": {
+        "guid": { "type": "integer" },
+        "entryId": { "type": "integer" },
+        "name": { "type": "string" },
+        "distance": { "type": "number", "minimum": 0 },
+        "hpPct": { "type": "number", "minimum": 0, "maximum": 100 }
+      },
+      "additionalProperties": true
+    },
+    "vision": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["label", "conf", "bbox"],
+        "properties": {
+          "label": { "type": "string" },
+          "conf": { "type": "number", "minimum": 0, "maximum": 1 },
+          "bbox": {
+            "type": "object",
+            "required": ["x1", "y1", "x2", "y2"],
+            "properties": {
+              "x1": { "type": "number", "minimum": 0 },
+              "y1": { "type": "number", "minimum": 0 },
+              "x2": { "type": "number", "minimum": 0 },
+              "y2": { "type": "number", "minimum": 0 }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "reason": { "type": "string" },
+    "tacticVersion": { "type": "string" }
+  },
+  "additionalProperties": true
+}
+

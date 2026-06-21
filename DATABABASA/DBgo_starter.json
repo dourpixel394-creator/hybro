@@ -1,0 +1,2306 @@
+{
+	"table": "НеизвестнаяТаблица",
+	"rows":
+	[
+		{
+			"quest_id": 45,
+			"LogTitle": "Discover Rolf's Fate",
+			"gameobject_entry": 55
+		},
+		{
+			"quest_id": 68,
+			"LogTitle": "The Legend of Stalvan",
+			"gameobject_entry": 3643
+		},
+		{
+			"quest_id": 71,
+			"LogTitle": "Report to Thomas",
+			"gameobject_entry": 56
+		},
+		{
+			"quest_id": 74,
+			"LogTitle": "The Legend of Stalvan",
+			"gameobject_entry": 1561
+		},
+		{
+			"quest_id": 100,
+			"LogTitle": "Call of Water",
+			"gameobject_entry": 113791
+		},
+		{
+			"quest_id": 138,
+			"LogTitle": "Captain Sanders' Hidden Treasure",
+			"gameobject_entry": 35
+		},
+		{
+			"quest_id": 139,
+			"LogTitle": "Captain Sanders' Hidden Treasure",
+			"gameobject_entry": 36
+		},
+		{
+			"quest_id": 140,
+			"LogTitle": "Captain Sanders' Hidden Treasure",
+			"gameobject_entry": 34
+		},
+		{
+			"quest_id": 169,
+			"LogTitle": "Wanted: Gath'Ilzogg",
+			"gameobject_entry": 60
+		},
+		{
+			"quest_id": 176,
+			"LogTitle": "Wanted:  \"Hogger\"",
+			"gameobject_entry": 68
+		},
+		{
+			"quest_id": 180,
+			"LogTitle": "Wanted: Lieutenant Fangore",
+			"gameobject_entry": 47
+		},
+		{
+			"quest_id": 199,
+			"LogTitle": "A Dark Threat Looms",
+			"gameobject_entry": 257
+		},
+		{
+			"quest_id": 225,
+			"LogTitle": "The Weathered Grave",
+			"gameobject_entry": 61
+		},
+		{
+			"quest_id": 230,
+			"LogTitle": "Sven's Camp",
+			"gameobject_entry": 59
+		},
+		{
+			"quest_id": 248,
+			"LogTitle": "Looking Further",
+			"gameobject_entry": 31
+		},
+		{
+			"quest_id": 249,
+			"LogTitle": "Morganth",
+			"gameobject_entry": 31
+		},
+		{
+			"quest_id": 254,
+			"LogTitle": "Digging Through the Dirt",
+			"gameobject_entry": 51708
+		},
+		{
+			"quest_id": 256,
+			"LogTitle": "WANTED: Chok'sul",
+			"gameobject_entry": 256
+		},
+		{
+			"quest_id": 283,
+			"LogTitle": "A Dark Threat Looms",
+			"gameobject_entry": 1585
+		},
+		{
+			"quest_id": 284,
+			"LogTitle": "The Search Continues",
+			"gameobject_entry": 261
+		},
+		{
+			"quest_id": 285,
+			"LogTitle": "Search More Hovels",
+			"gameobject_entry": 142151
+		},
+		{
+			"quest_id": 286,
+			"LogTitle": "Return the Statuette",
+			"gameobject_entry": 259
+		},
+		{
+			"quest_id": 292,
+			"LogTitle": "The Eye of Paleth",
+			"gameobject_entry": 112948
+		},
+		{
+			"quest_id": 311,
+			"LogTitle": "Return to Marleth",
+			"gameobject_entry": 270
+		},
+		{
+			"quest_id": 324,
+			"LogTitle": "The Lost Ingots",
+			"gameobject_entry": 2734
+		},
+		{
+			"quest_id": 328,
+			"LogTitle": "The Hidden Key",
+			"gameobject_entry": 287
+		},
+		{
+			"quest_id": 329,
+			"LogTitle": "The Spy Revealed!",
+			"gameobject_entry": 288
+		},
+		{
+			"quest_id": 398,
+			"LogTitle": "Wanted: Maggot Eye",
+			"gameobject_entry": 711
+		},
+		{
+			"quest_id": 403,
+			"LogTitle": "Guarded Thunderbrew Barrel",
+			"gameobject_entry": 269
+		},
+		{
+			"quest_id": 410,
+			"LogTitle": "The Dormant Shade",
+			"gameobject_entry": 1557
+		},
+		{
+			"quest_id": 417,
+			"LogTitle": "A Pilot's Revenge",
+			"gameobject_entry": 2059
+		},
+		{
+			"quest_id": 431,
+			"LogTitle": "Candles of Beckoning",
+			"gameobject_entry": 1586
+		},
+		{
+			"quest_id": 439,
+			"LogTitle": "Rot Hide Clues",
+			"gameobject_entry": 1593
+		},
+		{
+			"quest_id": 461,
+			"LogTitle": "The Hidden Niche",
+			"gameobject_entry": 1599
+		},
+		{
+			"quest_id": 474,
+			"LogTitle": "Defeat Nek'rosh",
+			"gameobject_entry": 1609
+		},
+		{
+			"quest_id": 478,
+			"LogTitle": "Maps and Runes",
+			"gameobject_entry": 1627
+		},
+		{
+			"quest_id": 491,
+			"LogTitle": "Wand to Bethor",
+			"gameobject_entry": 112888
+		},
+		{
+			"quest_id": 510,
+			"LogTitle": "Foreboding Plans",
+			"gameobject_entry": 1740
+		},
+		{
+			"quest_id": 510,
+			"LogTitle": "Foreboding Plans",
+			"gameobject_entry": 186420
+		},
+		{
+			"quest_id": 511,
+			"LogTitle": "Encrypted Letter",
+			"gameobject_entry": 1740
+		},
+		{
+			"quest_id": 511,
+			"LogTitle": "Encrypted Letter",
+			"gameobject_entry": 186420
+		},
+		{
+			"quest_id": 549,
+			"LogTitle": "WANTED: Syndicate Personnel",
+			"gameobject_entry": 1763
+		},
+		{
+			"quest_id": 566,
+			"LogTitle": "WANTED: Baron Vardus",
+			"gameobject_entry": 1763
+		},
+		{
+			"quest_id": 567,
+			"LogTitle": "Dangerous!",
+			"gameobject_entry": 2008
+		},
+		{
+			"quest_id": 585,
+			"LogTitle": "Speaking with Nezzliok",
+			"gameobject_entry": 2076
+		},
+		{
+			"quest_id": 586,
+			"LogTitle": "Speaking with Gan'zulah",
+			"gameobject_entry": 2076
+		},
+		{
+			"quest_id": 588,
+			"LogTitle": "The Fate of Yenniku",
+			"gameobject_entry": 2076
+		},
+		{
+			"quest_id": 597,
+			"LogTitle": "The Bloodsail Buccaneers",
+			"gameobject_entry": 2083
+		},
+		{
+			"quest_id": 619,
+			"LogTitle": "Enticing Negolash",
+			"gameobject_entry": 2289
+		},
+		{
+			"quest_id": 625,
+			"LogTitle": "Cortello's Riddle",
+			"gameobject_entry": 2553
+		},
+		{
+			"quest_id": 626,
+			"LogTitle": "Cortello's Riddle",
+			"gameobject_entry": 2555
+		},
+		{
+			"quest_id": 632,
+			"LogTitle": "The Thandol Span",
+			"gameobject_entry": 2652
+		},
+		{
+			"quest_id": 642,
+			"LogTitle": "The Princess Trapped",
+			"gameobject_entry": 138492
+		},
+		{
+			"quest_id": 646,
+			"LogTitle": "Trol'kalar",
+			"gameobject_entry": 2703
+		},
+		{
+			"quest_id": 651,
+			"LogTitle": "Stones of Binding",
+			"gameobject_entry": 2701
+		},
+		{
+			"quest_id": 652,
+			"LogTitle": "Breaking the Keystone",
+			"gameobject_entry": 2702
+		},
+		{
+			"quest_id": 653,
+			"LogTitle": "Myzrael's Allies",
+			"gameobject_entry": 2688
+		},
+		{
+			"quest_id": 684,
+			"LogTitle": "Wanted!  Marez Cowl",
+			"gameobject_entry": 2713
+		},
+		{
+			"quest_id": 685,
+			"LogTitle": "Wanted!  Otto and Falconcrest",
+			"gameobject_entry": 2713
+		},
+		{
+			"quest_id": 688,
+			"LogTitle": "Myzrael's Allies",
+			"gameobject_entry": 2688
+		},
+		{
+			"quest_id": 720,
+			"LogTitle": "A Sign of Hope",
+			"gameobject_entry": 2868
+		},
+		{
+			"quest_id": 739,
+			"LogTitle": "Murdaloc",
+			"gameobject_entry": 2875
+		},
+		{
+			"quest_id": 751,
+			"LogTitle": "The Ravaged Caravan",
+			"gameobject_entry": 2908
+		},
+		{
+			"quest_id": 779,
+			"LogTitle": "Seal of the Earth",
+			"gameobject_entry": 2933
+		},
+		{
+			"quest_id": 795,
+			"LogTitle": "Seal of the Earth",
+			"gameobject_entry": 2933
+		},
+		{
+			"quest_id": 895,
+			"LogTitle": "WANTED: Baron Longshore",
+			"gameobject_entry": 3972
+		},
+		{
+			"quest_id": 900,
+			"LogTitle": "Samophlange",
+			"gameobject_entry": 4141
+		},
+		{
+			"quest_id": 901,
+			"LogTitle": "Samophlange",
+			"gameobject_entry": 4141
+		},
+		{
+			"quest_id": 902,
+			"LogTitle": "Samophlange",
+			"gameobject_entry": 4141
+		},
+		{
+			"quest_id": 926,
+			"LogTitle": "Flawed Power Stone",
+			"gameobject_entry": 5620
+		},
+		{
+			"quest_id": 930,
+			"LogTitle": "The Glowing Fruit",
+			"gameobject_entry": 6751
+		},
+		{
+			"quest_id": 931,
+			"LogTitle": "The Shimmering Frond",
+			"gameobject_entry": 6752
+		},
+		{
+			"quest_id": 949,
+			"LogTitle": "The Twilight Camp",
+			"gameobject_entry": 10076
+		},
+		{
+			"quest_id": 950,
+			"LogTitle": "Return to Onu",
+			"gameobject_entry": 12666
+		},
+		{
+			"quest_id": 996,
+			"LogTitle": "Corrupted Windblossom",
+			"gameobject_entry": 164887
+		},
+		{
+			"quest_id": 998,
+			"LogTitle": "Corrupted Windblossom",
+			"gameobject_entry": 173327
+		},
+		{
+			"quest_id": 1001,
+			"LogTitle": "Buzzbox 411",
+			"gameobject_entry": 17182
+		},
+		{
+			"quest_id": 1002,
+			"LogTitle": "Buzzbox 323",
+			"gameobject_entry": 17183
+		},
+		{
+			"quest_id": 1003,
+			"LogTitle": "Buzzbox 525",
+			"gameobject_entry": 17184
+		},
+		{
+			"quest_id": 1055,
+			"LogTitle": "Raene's Cleansing",
+			"gameobject_entry": 19024
+		},
+		{
+			"quest_id": 1193,
+			"LogTitle": "A Broken Trap",
+			"gameobject_entry": 179485
+		},
+		{
+			"quest_id": 1194,
+			"LogTitle": "Rizzle's Schematics",
+			"gameobject_entry": 20805
+		},
+		{
+			"quest_id": 1219,
+			"LogTitle": "The Orc Report",
+			"gameobject_entry": 20985
+		},
+		{
+			"quest_id": 1238,
+			"LogTitle": "The Lost Report",
+			"gameobject_entry": 20985
+		},
+		{
+			"quest_id": 1239,
+			"LogTitle": "The Severed Head",
+			"gameobject_entry": 20985
+		},
+		{
+			"quest_id": 1251,
+			"LogTitle": "The Black Shield",
+			"gameobject_entry": 20992
+		},
+		{
+			"quest_id": 1252,
+			"LogTitle": "Lieutenant Paval Reethe",
+			"gameobject_entry": 21042
+		},
+		{
+			"quest_id": 1253,
+			"LogTitle": "The Black Shield",
+			"gameobject_entry": 20992
+		},
+		{
+			"quest_id": 1261,
+			"LogTitle": "Marg Speaks",
+			"gameobject_entry": 2076
+		},
+		{
+			"quest_id": 1268,
+			"LogTitle": "Suspicious Hoofprints",
+			"gameobject_entry": 187273
+		},
+		{
+			"quest_id": 1269,
+			"LogTitle": "Lieutenant Paval Reethe",
+			"gameobject_entry": 21042
+		},
+		{
+			"quest_id": 1284,
+			"LogTitle": "Suspicious Hoofprints",
+			"gameobject_entry": 187273
+		},
+		{
+			"quest_id": 1455,
+			"LogTitle": "The Karnitol Shipwreck",
+			"gameobject_entry": 35251
+		},
+		{
+			"quest_id": 1465,
+			"LogTitle": "Vahlarriel's Search",
+			"gameobject_entry": 50961
+		},
+		{
+			"quest_id": 1514,
+			"LogTitle": "Corrupted Windblossom",
+			"gameobject_entry": 174599
+		},
+		{
+			"quest_id": 1527,
+			"LogTitle": "Call of Fire",
+			"gameobject_entry": 61934
+		},
+		{
+			"quest_id": 1714,
+			"LogTitle": "Essence of the Exile",
+			"gameobject_entry": 89931
+		},
+		{
+			"quest_id": 2204,
+			"LogTitle": "Restoring the Necklace",
+			"gameobject_entry": 112877
+		},
+		{
+			"quest_id": 2278,
+			"LogTitle": "The Platinum Discs",
+			"gameobject_entry": 131474
+		},
+		{
+			"quest_id": 2279,
+			"LogTitle": "The Platinum Discs",
+			"gameobject_entry": 131474
+		},
+		{
+			"quest_id": 2280,
+			"LogTitle": "The Platinum Discs",
+			"gameobject_entry": 131474
+		},
+		{
+			"quest_id": 2399,
+			"LogTitle": "The Sprouted Fronds",
+			"gameobject_entry": 7510
+		},
+		{
+			"quest_id": 2523,
+			"LogTitle": "Corrupted Songflower",
+			"gameobject_entry": 164886
+		},
+		{
+			"quest_id": 2741,
+			"LogTitle": "The Super Egg-O-Matic",
+			"gameobject_entry": 142071
+		},
+		{
+			"quest_id": 2781,
+			"LogTitle": "WANTED: Caliph Scorpidsting",
+			"gameobject_entry": 142122
+		},
+		{
+			"quest_id": 2781,
+			"LogTitle": "WANTED: Caliph Scorpidsting",
+			"gameobject_entry": 150075
+		},
+		{
+			"quest_id": 2782,
+			"LogTitle": "Rin'ji's Secret",
+			"gameobject_entry": 142127
+		},
+		{
+			"quest_id": 2867,
+			"LogTitle": "Return to Feathermoon Stronghold",
+			"gameobject_entry": 142179
+		},
+		{
+			"quest_id": 2875,
+			"LogTitle": "WANTED: Andre Firebeard",
+			"gameobject_entry": 142122
+		},
+		{
+			"quest_id": 2875,
+			"LogTitle": "WANTED: Andre Firebeard",
+			"gameobject_entry": 150075
+		},
+		{
+			"quest_id": 2878,
+			"LogTitle": "Corrupted Songflower",
+			"gameobject_entry": 171939
+		},
+		{
+			"quest_id": 2903,
+			"LogTitle": "The Battle Plans",
+			"gameobject_entry": 142195
+		},
+		{
+			"quest_id": 2933,
+			"LogTitle": "Venom Bottles",
+			"gameobject_entry": 142702
+		},
+		{
+			"quest_id": 2933,
+			"LogTitle": "Venom Bottles",
+			"gameobject_entry": 142703
+		},
+		{
+			"quest_id": 2933,
+			"LogTitle": "Venom Bottles",
+			"gameobject_entry": 142704
+		},
+		{
+			"quest_id": 2933,
+			"LogTitle": "Venom Bottles",
+			"gameobject_entry": 142705
+		},
+		{
+			"quest_id": 2933,
+			"LogTitle": "Venom Bottles",
+			"gameobject_entry": 142706
+		},
+		{
+			"quest_id": 2933,
+			"LogTitle": "Venom Bottles",
+			"gameobject_entry": 142707
+		},
+		{
+			"quest_id": 2933,
+			"LogTitle": "Venom Bottles",
+			"gameobject_entry": 142712
+		},
+		{
+			"quest_id": 2933,
+			"LogTitle": "Venom Bottles",
+			"gameobject_entry": 142713
+		},
+		{
+			"quest_id": 2933,
+			"LogTitle": "Venom Bottles",
+			"gameobject_entry": 142714
+		},
+		{
+			"quest_id": 2940,
+			"LogTitle": "Feralas: A History",
+			"gameobject_entry": 142958
+		},
+		{
+			"quest_id": 2942,
+			"LogTitle": "The Morrow Stone",
+			"gameobject_entry": 144063
+		},
+		{
+			"quest_id": 2947,
+			"LogTitle": "Return of the Ring",
+			"gameobject_entry": 142487
+		},
+		{
+			"quest_id": 2949,
+			"LogTitle": "Return of the Ring",
+			"gameobject_entry": 142487
+		},
+		{
+			"quest_id": 2951,
+			"LogTitle": "The Sparklematic 5200!",
+			"gameobject_entry": 142487
+		},
+		{
+			"quest_id": 2952,
+			"LogTitle": "The Sparklematic 5200!",
+			"gameobject_entry": 142487
+		},
+		{
+			"quest_id": 2953,
+			"LogTitle": "More Sparklematic Action",
+			"gameobject_entry": 142487
+		},
+		{
+			"quest_id": 2954,
+			"LogTitle": "The Stone Watcher",
+			"gameobject_entry": 142343
+		},
+		{
+			"quest_id": 2967,
+			"LogTitle": "Return to Thunder Bluff",
+			"gameobject_entry": 142343
+		},
+		{
+			"quest_id": 2977,
+			"LogTitle": "Return to Ironforge",
+			"gameobject_entry": 142343
+		},
+		{
+			"quest_id": 3363,
+			"LogTitle": "Corrupted Songflower",
+			"gameobject_entry": 171942
+		},
+		{
+			"quest_id": 3368,
+			"LogTitle": "Suntara Stones",
+			"gameobject_entry": 175704
+		},
+		{
+			"quest_id": 3481,
+			"LogTitle": "Trinkets...",
+			"gameobject_entry": 149502
+		},
+		{
+			"quest_id": 3506,
+			"LogTitle": "Betrayed",
+			"gameobject_entry": 151286
+		},
+		{
+			"quest_id": 3844,
+			"LogTitle": "It's a Secret to Everybody",
+			"gameobject_entry": 161505
+		},
+		{
+			"quest_id": 3845,
+			"LogTitle": "It's a Secret to Everybody",
+			"gameobject_entry": 161504
+		},
+		{
+			"quest_id": 3914,
+			"LogTitle": "Linken's Sword",
+			"gameobject_entry": 148504
+		},
+		{
+			"quest_id": 4081,
+			"LogTitle": "KILL ON SIGHT: Dark Iron Dwarves",
+			"gameobject_entry": 164867
+		},
+		{
+			"quest_id": 4082,
+			"LogTitle": "KILL ON SIGHT: High Ranking Dark Iron Officials",
+			"gameobject_entry": 164868
+		},
+		{
+			"quest_id": 4083,
+			"LogTitle": "The Spectral Chalice",
+			"gameobject_entry": 164869
+		},
+		{
+			"quest_id": 4113,
+			"LogTitle": "Corrupted Songflower",
+			"gameobject_entry": 174594
+		},
+		{
+			"quest_id": 4114,
+			"LogTitle": "Corrupted Songflower",
+			"gameobject_entry": 174595
+		},
+		{
+			"quest_id": 4115,
+			"LogTitle": "Corrupted Windblossom",
+			"gameobject_entry": 174600
+		},
+		{
+			"quest_id": 4116,
+			"LogTitle": "Corrupted Songflower",
+			"gameobject_entry": 174596
+		},
+		{
+			"quest_id": 4117,
+			"LogTitle": "Corrupted Whipper Root",
+			"gameobject_entry": 164888
+		},
+		{
+			"quest_id": 4118,
+			"LogTitle": "Corrupted Songflower",
+			"gameobject_entry": 174597
+		},
+		{
+			"quest_id": 4119,
+			"LogTitle": "Corrupted Night Dragon",
+			"gameobject_entry": 164885
+		},
+		{
+			"quest_id": 4127,
+			"LogTitle": "Boat Wreckage",
+			"gameobject_entry": 164909
+		},
+		{
+			"quest_id": 4135,
+			"LogTitle": "The Writhing Deep",
+			"gameobject_entry": 164953
+		},
+		{
+			"quest_id": 4221,
+			"LogTitle": "Corrupted Windblossom",
+			"gameobject_entry": 174601
+		},
+		{
+			"quest_id": 4222,
+			"LogTitle": "Corrupted Windblossom",
+			"gameobject_entry": 174602
+		},
+		{
+			"quest_id": 4265,
+			"LogTitle": "Freed from the Hive",
+			"gameobject_entry": 164954
+		},
+		{
+			"quest_id": 4343,
+			"LogTitle": "Corrupted Windblossom",
+			"gameobject_entry": 174603
+		},
+		{
+			"quest_id": 4381,
+			"LogTitle": "Crystal Restore",
+			"gameobject_entry": 164955
+		},
+		{
+			"quest_id": 4382,
+			"LogTitle": "Crystal Force",
+			"gameobject_entry": 164957
+		},
+		{
+			"quest_id": 4383,
+			"LogTitle": "Crystal Ward",
+			"gameobject_entry": 164956
+		},
+		{
+			"quest_id": 4384,
+			"LogTitle": "Crystal Yield",
+			"gameobject_entry": 164956
+		},
+		{
+			"quest_id": 4385,
+			"LogTitle": "Crystal Charge",
+			"gameobject_entry": 164955
+		},
+		{
+			"quest_id": 4386,
+			"LogTitle": "Crystal Spire",
+			"gameobject_entry": 164957
+		},
+		{
+			"quest_id": 4401,
+			"LogTitle": "Corrupted Songflower",
+			"gameobject_entry": 174598
+		},
+		{
+			"quest_id": 4403,
+			"LogTitle": "Corrupted Windblossom",
+			"gameobject_entry": 174604
+		},
+		{
+			"quest_id": 4443,
+			"LogTitle": "Corrupted Whipper Root",
+			"gameobject_entry": 173284
+		},
+		{
+			"quest_id": 4444,
+			"LogTitle": "Corrupted Whipper Root",
+			"gameobject_entry": 174605
+		},
+		{
+			"quest_id": 4445,
+			"LogTitle": "Corrupted Whipper Root",
+			"gameobject_entry": 174606
+		},
+		{
+			"quest_id": 4446,
+			"LogTitle": "Corrupted Whipper Root",
+			"gameobject_entry": 174607
+		},
+		{
+			"quest_id": 4447,
+			"LogTitle": "Corrupted Night Dragon",
+			"gameobject_entry": 174684
+		},
+		{
+			"quest_id": 4448,
+			"LogTitle": "Corrupted Night Dragon",
+			"gameobject_entry": 173324
+		},
+		{
+			"quest_id": 4449,
+			"LogTitle": "Caught!",
+			"gameobject_entry": 173265
+		},
+		{
+			"quest_id": 4450,
+			"LogTitle": "Ledger from Tanaris",
+			"gameobject_entry": 173265
+		},
+		{
+			"quest_id": 4461,
+			"LogTitle": "Corrupted Whipper Root",
+			"gameobject_entry": 174686
+		},
+		{
+			"quest_id": 4462,
+			"LogTitle": "Corrupted Night Dragon",
+			"gameobject_entry": 174608
+		},
+		{
+			"quest_id": 4464,
+			"LogTitle": "Corrupted Songflower",
+			"gameobject_entry": 174712
+		},
+		{
+			"quest_id": 4465,
+			"LogTitle": "Corrupted Songflower",
+			"gameobject_entry": 174713
+		},
+		{
+			"quest_id": 4466,
+			"LogTitle": "Corrupted Windblossom",
+			"gameobject_entry": 174708
+		},
+		{
+			"quest_id": 4467,
+			"LogTitle": "Corrupted Windblossom",
+			"gameobject_entry": 174709
+		},
+		{
+			"quest_id": 4501,
+			"LogTitle": "Beware of Pterrordax",
+			"gameobject_entry": 174682
+		},
+		{
+			"quest_id": 4561,
+			"LogTitle": "Testing for Impurities - Un'Goro Crater",
+			"gameobject_entry": 175265
+		},
+		{
+			"quest_id": 4601,
+			"LogTitle": "The Sparklematic 5200!",
+			"gameobject_entry": 175084
+		},
+		{
+			"quest_id": 4602,
+			"LogTitle": "The Sparklematic 5200!",
+			"gameobject_entry": 175085
+		},
+		{
+			"quest_id": 4603,
+			"LogTitle": "More Sparklematic Action",
+			"gameobject_entry": 175084
+		},
+		{
+			"quest_id": 4604,
+			"LogTitle": "More Sparklematic Action",
+			"gameobject_entry": 175085
+		},
+		{
+			"quest_id": 4605,
+			"LogTitle": "The Sparklematic 5200!",
+			"gameobject_entry": 175084
+		},
+		{
+			"quest_id": 4606,
+			"LogTitle": "The Sparklematic 5200!",
+			"gameobject_entry": 175085
+		},
+		{
+			"quest_id": 4661,
+			"LogTitle": "Testing for Corruption - Felwood",
+			"gameobject_entry": 174848
+		},
+		{
+			"quest_id": 4722,
+			"LogTitle": "Beached Sea Turtle",
+			"gameobject_entry": 176190
+		},
+		{
+			"quest_id": 4723,
+			"LogTitle": "Beached Sea Creature",
+			"gameobject_entry": 175233
+		},
+		{
+			"quest_id": 4725,
+			"LogTitle": "Beached Sea Turtle",
+			"gameobject_entry": 176197
+		},
+		{
+			"quest_id": 4727,
+			"LogTitle": "Beached Sea Turtle",
+			"gameobject_entry": 176196
+		},
+		{
+			"quest_id": 4728,
+			"LogTitle": "Beached Sea Creature",
+			"gameobject_entry": 175226
+		},
+		{
+			"quest_id": 4730,
+			"LogTitle": "Beached Sea Creature",
+			"gameobject_entry": 175227
+		},
+		{
+			"quest_id": 4731,
+			"LogTitle": "Beached Sea Turtle",
+			"gameobject_entry": 176198
+		},
+		{
+			"quest_id": 4732,
+			"LogTitle": "Beached Sea Turtle",
+			"gameobject_entry": 176191
+		},
+		{
+			"quest_id": 4733,
+			"LogTitle": "Beached Sea Creature",
+			"gameobject_entry": 175230
+		},
+		{
+			"quest_id": 4740,
+			"LogTitle": "WANTED: Murkdeep!",
+			"gameobject_entry": 175320
+		},
+		{
+			"quest_id": 4813,
+			"LogTitle": "The Fragments Within",
+			"gameobject_entry": 175524
+		},
+		{
+			"quest_id": 4863,
+			"LogTitle": "Enraged Wildkin",
+			"gameobject_entry": 175587
+		},
+		{
+			"quest_id": 4864,
+			"LogTitle": "Enraged Wildkin",
+			"gameobject_entry": 175586
+		},
+		{
+			"quest_id": 5022,
+			"LogTitle": "Better Late Than Never",
+			"gameobject_entry": 175894
+		},
+		{
+			"quest_id": 5023,
+			"LogTitle": "Better Late Than Never",
+			"gameobject_entry": 175894
+		},
+		{
+			"quest_id": 5058,
+			"LogTitle": "Mrs. Dalson's Diary",
+			"gameobject_entry": 175926
+		},
+		{
+			"quest_id": 5059,
+			"LogTitle": "Locked Away",
+			"gameobject_entry": 175925
+		},
+		{
+			"quest_id": 5060,
+			"LogTitle": "Locked Away",
+			"gameobject_entry": 175924
+		},
+		{
+			"quest_id": 5063,
+			"LogTitle": "Cap of the Scarlet Savant",
+			"gameobject_entry": 175927
+		},
+		{
+			"quest_id": 5067,
+			"LogTitle": "Leggings of Arcana",
+			"gameobject_entry": 175927
+		},
+		{
+			"quest_id": 5068,
+			"LogTitle": "Breastplate of Bloodthirst",
+			"gameobject_entry": 175927
+		},
+		{
+			"quest_id": 5085,
+			"LogTitle": "Mystery Goo",
+			"gameobject_entry": 176091
+		},
+		{
+			"quest_id": 5103,
+			"LogTitle": "Hot Fiery Death",
+			"gameobject_entry": 176090
+		},
+		{
+			"quest_id": 5147,
+			"LogTitle": "Wanted - Arnak Grimtotem",
+			"gameobject_entry": 176115
+		},
+		{
+			"quest_id": 5166,
+			"LogTitle": "Breastplate of the Chromatic Flight",
+			"gameobject_entry": 176192
+		},
+		{
+			"quest_id": 5167,
+			"LogTitle": "Legplates of the Chromatic Defier",
+			"gameobject_entry": 176192
+		},
+		{
+			"quest_id": 5217,
+			"LogTitle": "Return to Chillwind Camp",
+			"gameobject_entry": 176361
+		},
+		{
+			"quest_id": 5218,
+			"LogTitle": "Felstone Field Cauldron",
+			"gameobject_entry": 176361
+		},
+		{
+			"quest_id": 5220,
+			"LogTitle": "Return to Chillwind Camp",
+			"gameobject_entry": 177289
+		},
+		{
+			"quest_id": 5221,
+			"LogTitle": "Dalson's Tears Cauldron",
+			"gameobject_entry": 177289
+		},
+		{
+			"quest_id": 5223,
+			"LogTitle": "Return to Chillwind Camp",
+			"gameobject_entry": 176393
+		},
+		{
+			"quest_id": 5224,
+			"LogTitle": "Writhing Haunt Cauldron",
+			"gameobject_entry": 176393
+		},
+		{
+			"quest_id": 5226,
+			"LogTitle": "Return to Chillwind Camp",
+			"gameobject_entry": 176392
+		},
+		{
+			"quest_id": 5227,
+			"LogTitle": "Gahrron's Withering Cauldron",
+			"gameobject_entry": 176392
+		},
+		{
+			"quest_id": 5230,
+			"LogTitle": "Return to the Bulwark",
+			"gameobject_entry": 176361
+		},
+		{
+			"quest_id": 5232,
+			"LogTitle": "Return to the Bulwark",
+			"gameobject_entry": 177289
+		},
+		{
+			"quest_id": 5234,
+			"LogTitle": "Return to the Bulwark",
+			"gameobject_entry": 176393
+		},
+		{
+			"quest_id": 5236,
+			"LogTitle": "Return to the Bulwark",
+			"gameobject_entry": 176392
+		},
+		{
+			"quest_id": 5464,
+			"LogTitle": "Menethil's Gift",
+			"gameobject_entry": 176631
+		},
+		{
+			"quest_id": 6024,
+			"LogTitle": "Hameya's Plea",
+			"gameobject_entry": 177667
+		},
+		{
+			"quest_id": 6161,
+			"LogTitle": "Claim Rackmore's Treasure!",
+			"gameobject_entry": 177787
+		},
+		{
+			"quest_id": 6284,
+			"LogTitle": "Arachnophobia",
+			"gameobject_entry": 177904
+		},
+		{
+			"quest_id": 6389,
+			"LogTitle": "A Plague Upon Thee",
+			"gameobject_entry": 177491
+		},
+		{
+			"quest_id": 6390,
+			"LogTitle": "A Plague Upon Thee",
+			"gameobject_entry": 177491
+		},
+		{
+			"quest_id": 7401,
+			"LogTitle": "Wanted: DWARVES!",
+			"gameobject_entry": 179438
+		},
+		{
+			"quest_id": 7701,
+			"LogTitle": "WANTED: Overseer Maltorius",
+			"gameobject_entry": 179827
+		},
+		{
+			"quest_id": 7728,
+			"LogTitle": "STOLEN: Smithing Tuyere and Lookout's Spyglass",
+			"gameobject_entry": 179827
+		},
+		{
+			"quest_id": 7729,
+			"LogTitle": "JOB OPPORTUNITY: Culling the Competition",
+			"gameobject_entry": 179827
+		},
+		{
+			"quest_id": 7861,
+			"LogTitle": "Wanted: Vile Priestess Hexx and Her Minions",
+			"gameobject_entry": 179913
+		},
+		{
+			"quest_id": 7862,
+			"LogTitle": "Job Opening: Guard Captain of Revantusk Village",
+			"gameobject_entry": 179913
+		},
+		{
+			"quest_id": 8227,
+			"LogTitle": "Nat's Measuring Tape",
+			"gameobject_entry": 180366
+		},
+		{
+			"quest_id": 8283,
+			"LogTitle": "Wanted - Deathclasp, Terror of the Sands",
+			"gameobject_entry": 180448
+		},
+		{
+			"quest_id": 8313,
+			"LogTitle": "Sharing the Knowledge",
+			"gameobject_entry": 180503
+		},
+		{
+			"quest_id": 8409,
+			"LogTitle": "Ruined Kegs",
+			"gameobject_entry": 180570
+		},
+		{
+			"quest_id": 8468,
+			"LogTitle": "Wanted: Thaelis the Hungerer",
+			"gameobject_entry": 180918
+		},
+		{
+			"quest_id": 8519,
+			"LogTitle": "A Pawn on the Eternal Board",
+			"gameobject_entry": 180633
+		},
+		{
+			"quest_id": 8578,
+			"LogTitle": "Scrying Goggles? No Problem!",
+			"gameobject_entry": 180642
+		},
+		{
+			"quest_id": 8598,
+			"LogTitle": "rAnS0m",
+			"gameobject_entry": 180652
+		},
+		{
+			"quest_id": 8743,
+			"LogTitle": "Bang a Gong!",
+			"gameobject_entry": 180717
+		},
+		{
+			"quest_id": 8743,
+			"LogTitle": "Bang a Gong!",
+			"gameobject_entry": 180718
+		},
+		{
+			"quest_id": 8744,
+			"LogTitle": "A Carefully Wrapped Present",
+			"gameobject_entry": 180743
+		},
+		{
+			"quest_id": 8768,
+			"LogTitle": "A Gaily Wrapped Present",
+			"gameobject_entry": 180747
+		},
+		{
+			"quest_id": 8769,
+			"LogTitle": "A Ticking Present",
+			"gameobject_entry": 180748
+		},
+		{
+			"quest_id": 8788,
+			"LogTitle": "A Gently Shaken Gift",
+			"gameobject_entry": 180746
+		},
+		{
+			"quest_id": 8803,
+			"LogTitle": "A Festive Gift",
+			"gameobject_entry": 180793
+		},
+		{
+			"quest_id": 8891,
+			"LogTitle": "Abandoned Investigations",
+			"gameobject_entry": 181011
+		},
+		{
+			"quest_id": 8893,
+			"LogTitle": "The Super Egg-O-Matic",
+			"gameobject_entry": 142071
+		},
+		{
+			"quest_id": 9156,
+			"LogTitle": "Wanted: Knucklerot and Luzran",
+			"gameobject_entry": 181147
+		},
+		{
+			"quest_id": 9162,
+			"LogTitle": "Hints of the Past",
+			"gameobject_entry": 181150
+		},
+		{
+			"quest_id": 9215,
+			"LogTitle": "Bring Me Kel'gash's Head!",
+			"gameobject_entry": 181153
+		},
+		{
+			"quest_id": 9466,
+			"LogTitle": "Wanted: Blacktalon the Savage",
+			"gameobject_entry": 181638
+		},
+		{
+			"quest_id": 9475,
+			"LogTitle": "Reclaiming the Eggs",
+			"gameobject_entry": 181643
+		},
+		{
+			"quest_id": 9476,
+			"LogTitle": "In Pursuit of Featherbeard",
+			"gameobject_entry": 181649
+		},
+		{
+			"quest_id": 9557,
+			"LogTitle": "Deciphering the Book",
+			"gameobject_entry": 181756
+		},
+		{
+			"quest_id": 9566,
+			"LogTitle": "Blood Crystals",
+			"gameobject_entry": 181748
+		},
+		{
+			"quest_id": 9619,
+			"LogTitle": "The Rune of Summoning",
+			"gameobject_entry": 181698
+		},
+		{
+			"quest_id": 9646,
+			"LogTitle": "WANTED: Deathclaw",
+			"gameobject_entry": 181889
+		},
+		{
+			"quest_id": 9706,
+			"LogTitle": "Galaen's Journal - The Fate of Vindicator Saruan",
+			"gameobject_entry": 182032
+		},
+		{
+			"quest_id": 9730,
+			"LogTitle": "Leader of the Darkcrest",
+			"gameobject_entry": 182115
+		},
+		{
+			"quest_id": 9817,
+			"LogTitle": "Leader of the Bloodscale",
+			"gameobject_entry": 182115
+		},
+		{
+			"quest_id": 9820,
+			"LogTitle": "WANTED: Boss Grog'ak",
+			"gameobject_entry": 182165
+		},
+		{
+			"quest_id": 9935,
+			"LogTitle": "Wanted: Giselda the Crone",
+			"gameobject_entry": 182392
+		},
+		{
+			"quest_id": 9936,
+			"LogTitle": "Wanted: Giselda the Crone",
+			"gameobject_entry": 182393
+		},
+		{
+			"quest_id": 9939,
+			"LogTitle": "Wanted: Zorbo the Advisor",
+			"gameobject_entry": 182392
+		},
+		{
+			"quest_id": 9940,
+			"LogTitle": "Wanted: Zorbo the Advisor",
+			"gameobject_entry": 182393
+		},
+		{
+			"quest_id": 10012,
+			"LogTitle": "Fel Orc Plans",
+			"gameobject_entry": 182549
+		},
+		{
+			"quest_id": 10013,
+			"LogTitle": "An Unseen Hand",
+			"gameobject_entry": 182549
+		},
+		{
+			"quest_id": 10033,
+			"LogTitle": "Wanted: Bonelashers Dead!",
+			"gameobject_entry": 182587
+		},
+		{
+			"quest_id": 10034,
+			"LogTitle": "Wanted: Bonelashers Dead!",
+			"gameobject_entry": 182588
+		},
+		{
+			"quest_id": 10095,
+			"LogTitle": "Into the Heart of the Labyrinth",
+			"gameobject_entry": 182947
+		},
+		{
+			"quest_id": 10116,
+			"LogTitle": "Wanted: Chieftain Mummaki",
+			"gameobject_entry": 183284
+		},
+		{
+			"quest_id": 10117,
+			"LogTitle": "Wanted: Chieftain Mummaki",
+			"gameobject_entry": 182165
+		},
+		{
+			"quest_id": 10245,
+			"LogTitle": "B'naar Console Transcription",
+			"gameobject_entry": 183770
+		},
+		{
+			"quest_id": 10261,
+			"LogTitle": "Wanted: Annihilator Servo!",
+			"gameobject_entry": 183811
+		},
+		{
+			"quest_id": 10314,
+			"LogTitle": "A Lingering Suspicion",
+			"gameobject_entry": 184300
+		},
+		{
+			"quest_id": 10489,
+			"LogTitle": "Felling an Ancient Tree",
+			"gameobject_entry": 184660
+		},
+		{
+			"quest_id": 10556,
+			"LogTitle": "Scratches",
+			"gameobject_entry": 184825
+		},
+		{
+			"quest_id": 10647,
+			"LogTitle": "Wanted: Uvuros, Scourge of Shadowmoon",
+			"gameobject_entry": 184945
+		},
+		{
+			"quest_id": 10648,
+			"LogTitle": "Wanted: Uvuros, Scourge of Shadowmoon",
+			"gameobject_entry": 184946
+		},
+		{
+			"quest_id": 10690,
+			"LogTitle": "The Den Mother",
+			"gameobject_entry": 185035
+		},
+		{
+			"quest_id": 10701,
+			"LogTitle": "Breaking Down Netherock",
+			"gameobject_entry": 183811
+		},
+		{
+			"quest_id": 10781,
+			"LogTitle": "Battle of the Crimson Watch",
+			"gameobject_entry": 185126
+		},
+		{
+			"quest_id": 10809,
+			"LogTitle": "Wanted: Worg Master Kruush",
+			"gameobject_entry": 185166
+		},
+		{
+			"quest_id": 10820,
+			"LogTitle": "Deceive thy Enemy",
+			"gameobject_entry": 185165
+		},
+		{
+			"quest_id": 10821,
+			"LogTitle": "You're Fired!",
+			"gameobject_entry": 185165
+		},
+		{
+			"quest_id": 11184,
+			"LogTitle": "WANTED: Goreclaw the Ravenous",
+			"gameobject_entry": 186426
+		},
+		{
+			"quest_id": 11254,
+			"LogTitle": "The Dragonskin Map",
+			"gameobject_entry": 186585
+		},
+		{
+			"quest_id": 11454,
+			"LogTitle": "Seek the Saboteurs",
+			"gameobject_entry": 186881
+		},
+		{
+			"quest_id": 11605,
+			"LogTitle": "The Honored Ancestors",
+			"gameobject_entry": 187565
+		},
+		{
+			"quest_id": 11607,
+			"LogTitle": "The Lost Spirits",
+			"gameobject_entry": 187565
+		},
+		{
+			"quest_id": 11609,
+			"LogTitle": "Picking Up the Pieces",
+			"gameobject_entry": 187565
+		},
+		{
+			"quest_id": 11610,
+			"LogTitle": "Leading the Ancestors Home",
+			"gameobject_entry": 187565
+		},
+		{
+			"quest_id": 11724,
+			"LogTitle": "Massive Moth Omelet?",
+			"gameobject_entry": 187905
+		},
+		{
+			"quest_id": 11902,
+			"LogTitle": "Pernicious Evidence",
+			"gameobject_entry": 188085
+		},
+		{
+			"quest_id": 11920,
+			"LogTitle": "Cultists Among Us",
+			"gameobject_entry": 187851
+		},
+		{
+			"quest_id": 11986,
+			"LogTitle": "The Damaged Journal",
+			"gameobject_entry": 188261
+		},
+		{
+			"quest_id": 12011,
+			"LogTitle": "Signs of Big Watery Trouble",
+			"gameobject_entry": 188364
+		},
+		{
+			"quest_id": 12020,
+			"LogTitle": "This One Time, When I Was Drunk...",
+			"gameobject_entry": 189989
+		},
+		{
+			"quest_id": 12026,
+			"LogTitle": "The Damaged Journal",
+			"gameobject_entry": 188261
+		},
+		{
+			"quest_id": 12031,
+			"LogTitle": "Freedom for the Lingering",
+			"gameobject_entry": 188419
+		},
+		{
+			"quest_id": 12032,
+			"LogTitle": "Conversing With the Depths",
+			"gameobject_entry": 188419
+		},
+		{
+			"quest_id": 12089,
+			"LogTitle": "Wanted: Magister Keldonus",
+			"gameobject_entry": 188418
+		},
+		{
+			"quest_id": 12090,
+			"LogTitle": "Wanted: Gigantaur",
+			"gameobject_entry": 188418
+		},
+		{
+			"quest_id": 12091,
+			"LogTitle": "Wanted: Dreadtalon",
+			"gameobject_entry": 188418
+		},
+		{
+			"quest_id": 12133,
+			"LogTitle": "Smash the Pumpkin",
+			"gameobject_entry": 186887
+		},
+		{
+			"quest_id": 12155,
+			"LogTitle": "Smash the Pumpkin",
+			"gameobject_entry": 186887
+		},
+		{
+			"quest_id": 12192,
+			"LogTitle": "This One Time, When I Was Drunk...",
+			"gameobject_entry": 189990
+		},
+		{
+			"quest_id": 12205,
+			"LogTitle": "Wanted: The Scarlet Onslaught",
+			"gameobject_entry": 188649
+		},
+		{
+			"quest_id": 12225,
+			"LogTitle": "Mmm... Amberseeds!",
+			"gameobject_entry": 188667
+		},
+		{
+			"quest_id": 12286,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 189303
+		},
+		{
+			"quest_id": 12312,
+			"LogTitle": "Secrets of the Scourge",
+			"gameobject_entry": 189311
+		},
+		{
+			"quest_id": 12331,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190034
+		},
+		{
+			"quest_id": 12332,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190036
+		},
+		{
+			"quest_id": 12333,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190037
+		},
+		{
+			"quest_id": 12334,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190038
+		},
+		{
+			"quest_id": 12335,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190039
+		},
+		{
+			"quest_id": 12336,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190040
+		},
+		{
+			"quest_id": 12337,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190041
+		},
+		{
+			"quest_id": 12338,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190042
+		},
+		{
+			"quest_id": 12339,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190043
+		},
+		{
+			"quest_id": 12340,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190047
+		},
+		{
+			"quest_id": 12341,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190045
+		},
+		{
+			"quest_id": 12342,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190046
+		},
+		{
+			"quest_id": 12343,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190044
+		},
+		{
+			"quest_id": 12344,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190048
+		},
+		{
+			"quest_id": 12345,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190035
+		},
+		{
+			"quest_id": 12346,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190049
+		},
+		{
+			"quest_id": 12347,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190050
+		},
+		{
+			"quest_id": 12348,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190051
+		},
+		{
+			"quest_id": 12349,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190052
+		},
+		{
+			"quest_id": 12350,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190053
+		},
+		{
+			"quest_id": 12351,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190054
+		},
+		{
+			"quest_id": 12352,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190055
+		},
+		{
+			"quest_id": 12353,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190056
+		},
+		{
+			"quest_id": 12354,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190057
+		},
+		{
+			"quest_id": 12355,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190058
+		},
+		{
+			"quest_id": 12356,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190059
+		},
+		{
+			"quest_id": 12357,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190060
+		},
+		{
+			"quest_id": 12358,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190061
+		},
+		{
+			"quest_id": 12359,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190062
+		},
+		{
+			"quest_id": 12360,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190063
+		},
+		{
+			"quest_id": 12361,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190064
+		},
+		{
+			"quest_id": 12362,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190065
+		},
+		{
+			"quest_id": 12363,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190066
+		},
+		{
+			"quest_id": 12364,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190067
+		},
+		{
+			"quest_id": 12365,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190068
+		},
+		{
+			"quest_id": 12366,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190069
+		},
+		{
+			"quest_id": 12367,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190070
+		},
+		{
+			"quest_id": 12368,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190071
+		},
+		{
+			"quest_id": 12369,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190072
+		},
+		{
+			"quest_id": 12370,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190073
+		},
+		{
+			"quest_id": 12371,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190074
+		},
+		{
+			"quest_id": 12373,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190075
+		},
+		{
+			"quest_id": 12374,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190076
+		},
+		{
+			"quest_id": 12375,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190077
+		},
+		{
+			"quest_id": 12376,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190078
+		},
+		{
+			"quest_id": 12377,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190079
+		},
+		{
+			"quest_id": 12378,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190080
+		},
+		{
+			"quest_id": 12379,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190081
+		},
+		{
+			"quest_id": 12380,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190082
+		},
+		{
+			"quest_id": 12381,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190083
+		},
+		{
+			"quest_id": 12382,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190084
+		},
+		{
+			"quest_id": 12383,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190085
+		},
+		{
+			"quest_id": 12384,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190086
+		},
+		{
+			"quest_id": 12385,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190087
+		},
+		{
+			"quest_id": 12386,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190088
+		},
+		{
+			"quest_id": 12387,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190089
+		},
+		{
+			"quest_id": 12388,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190090
+		},
+		{
+			"quest_id": 12389,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190091
+		},
+		{
+			"quest_id": 12390,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190096
+		},
+		{
+			"quest_id": 12391,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190097
+		},
+		{
+			"quest_id": 12392,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190098
+		},
+		{
+			"quest_id": 12393,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190099
+		},
+		{
+			"quest_id": 12394,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190100
+		},
+		{
+			"quest_id": 12395,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190101
+		},
+		{
+			"quest_id": 12396,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190102
+		},
+		{
+			"quest_id": 12397,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190103
+		},
+		{
+			"quest_id": 12398,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190104
+		},
+		{
+			"quest_id": 12399,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190105
+		},
+		{
+			"quest_id": 12400,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190106
+		},
+		{
+			"quest_id": 12401,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190107
+		},
+		{
+			"quest_id": 12402,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190108
+		},
+		{
+			"quest_id": 12403,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190109
+		},
+		{
+			"quest_id": 12404,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190110
+		},
+		{
+			"quest_id": 12404,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190111
+		},
+		{
+			"quest_id": 12406,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190112
+		},
+		{
+			"quest_id": 12407,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190113
+		},
+		{
+			"quest_id": 12408,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190114
+		},
+		{
+			"quest_id": 12409,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190115
+		},
+		{
+			"quest_id": 12409,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 190116
+		},
+		{
+			"quest_id": 12438,
+			"LogTitle": "Wanted: Kreug Oathbreaker",
+			"gameobject_entry": 190020
+		},
+		{
+			"quest_id": 12441,
+			"LogTitle": "Wanted: High Shaman Bloodpaw",
+			"gameobject_entry": 190020
+		},
+		{
+			"quest_id": 12442,
+			"LogTitle": "Wanted: Onslaught Commander Iustus",
+			"gameobject_entry": 190020
+		},
+		{
+			"quest_id": 12567,
+			"LogTitle": "Blessing of Zim'Abwa",
+			"gameobject_entry": 190535
+		},
+		{
+			"quest_id": 12618,
+			"LogTitle": "Blessing of Zim'Torga",
+			"gameobject_entry": 190602
+		},
+		{
+			"quest_id": 12656,
+			"LogTitle": "Blessing of Zim'Rhuk",
+			"gameobject_entry": 190657
+		},
+		{
+			"quest_id": 12691,
+			"LogTitle": "A Timeworn Coffer",
+			"gameobject_entry": 190768
+		},
+		{
+			"quest_id": 12711,
+			"LogTitle": "Abandoned Mail",
+			"gameobject_entry": 190917
+		},
+		{
+			"quest_id": 12718,
+			"LogTitle": "More Skulls For Brew",
+			"gameobject_entry": 190936
+		},
+		{
+			"quest_id": 12802,
+			"LogTitle": "My Heart is in Your Hands",
+			"gameobject_entry": 188365
+		},
+		{
+			"quest_id": 12857,
+			"LogTitle": "Wanted: Ragemane's Flipper",
+			"gameobject_entry": 191728
+		},
+		{
+			"quest_id": 12872,
+			"LogTitle": "Norgannon's Shell",
+			"gameobject_entry": 191760
+		},
+		{
+			"quest_id": 12883,
+			"LogTitle": "Orders From Drakuru",
+			"gameobject_entry": 191766
+		},
+		{
+			"quest_id": 12928,
+			"LogTitle": "Norgannon's Shell",
+			"gameobject_entry": 191760
+		},
+		{
+			"quest_id": 12940,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 191878
+		},
+		{
+			"quest_id": 12941,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 191879
+		},
+		{
+			"quest_id": 12944,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 191880
+		},
+		{
+			"quest_id": 12945,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 191881
+		},
+		{
+			"quest_id": 12946,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 191882
+		},
+		{
+			"quest_id": 12947,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 191883
+		},
+		{
+			"quest_id": 12950,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 192018
+		},
+		{
+			"quest_id": 12953,
+			"LogTitle": "Valkyrion Must Burn",
+			"gameobject_entry": 192072
+		},
+		{
+			"quest_id": 12956,
+			"LogTitle": "A Spark of Hope",
+			"gameobject_entry": 192060
+		},
+		{
+			"quest_id": 12977,
+			"LogTitle": "Blowing Hodir's Horn",
+			"gameobject_entry": 192078
+		},
+		{
+			"quest_id": 12981,
+			"LogTitle": "Hot and Cold",
+			"gameobject_entry": 192071
+		},
+		{
+			"quest_id": 13003,
+			"LogTitle": "Thrusting Hodir's Spear",
+			"gameobject_entry": 192079
+		},
+		{
+			"quest_id": 13006,
+			"LogTitle": "Polishing the Helm",
+			"gameobject_entry": 192080
+		},
+		{
+			"quest_id": 13046,
+			"LogTitle": "Feeding Arngrim",
+			"gameobject_entry": 192524
+		},
+		{
+			"quest_id": 13083,
+			"LogTitle": "Light Within the Darkness",
+			"gameobject_entry": 192833
+		},
+		{
+			"quest_id": 13263,
+			"LogTitle": "A Short Fuse",
+			"gameobject_entry": 193400
+		},
+		{
+			"quest_id": 13271,
+			"LogTitle": "A Voice in the Dark",
+			"gameobject_entry": 193195
+		},
+		{
+			"quest_id": 13389,
+			"LogTitle": "A Short Fuse",
+			"gameobject_entry": 193400
+		},
+		{
+			"quest_id": 13390,
+			"LogTitle": "A Voice in the Dark",
+			"gameobject_entry": 193195
+		},
+		{
+			"quest_id": 13433,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194056
+		},
+		{
+			"quest_id": 13434,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194057
+		},
+		{
+			"quest_id": 13435,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194058
+		},
+		{
+			"quest_id": 13436,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194059
+		},
+		{
+			"quest_id": 13437,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194060
+		},
+		{
+			"quest_id": 13438,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194061
+		},
+		{
+			"quest_id": 13439,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194062
+		},
+		{
+			"quest_id": 13448,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194063
+		},
+		{
+			"quest_id": 13452,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194064
+		},
+		{
+			"quest_id": 13456,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194065
+		},
+		{
+			"quest_id": 13459,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194066
+		},
+		{
+			"quest_id": 13460,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194067
+		},
+		{
+			"quest_id": 13461,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194068
+		},
+		{
+			"quest_id": 13462,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194069
+		},
+		{
+			"quest_id": 13463,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194070
+		},
+		{
+			"quest_id": 13464,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194071
+		},
+		{
+			"quest_id": 13465,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194072
+		},
+		{
+			"quest_id": 13466,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194073
+		},
+		{
+			"quest_id": 13467,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194074
+		},
+		{
+			"quest_id": 13468,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194075
+		},
+		{
+			"quest_id": 13469,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194076
+		},
+		{
+			"quest_id": 13470,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194077
+		},
+		{
+			"quest_id": 13471,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194078
+		},
+		{
+			"quest_id": 13472,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194079
+		},
+		{
+			"quest_id": 13473,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194080
+		},
+		{
+			"quest_id": 13474,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194081
+		},
+		{
+			"quest_id": 13501,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194084
+		},
+		{
+			"quest_id": 13548,
+			"LogTitle": "Candy Bucket",
+			"gameobject_entry": 194119
+		},
+		{
+			"quest_id": 13629,
+			"LogTitle": "Val'anyr, Hammer of Ancient Kings",
+			"gameobject_entry": 194555
+		},
+		{
+			"quest_id": 13966,
+			"LogTitle": "A Winter Veil Gift",
+			"gameobject_entry": 187236
+		},
+		{
+			"quest_id": 24857,
+			"LogTitle": "Attack on Camp Narache",
+			"gameobject_entry": 3076
+		},
+		{
+			"quest_id": 108743,
+			"LogTitle": "Simply Bang a Gong!",
+			"gameobject_entry": 180717
+		}
+	]
+}

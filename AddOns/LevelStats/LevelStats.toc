@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: LevelStats
+## Notes: Статистика прокачки: убийства, XP/hour, топ мобов
+## Author: Ouxel + Codex
+## Version: 1.0.0
+## SavedVariables: LevelStatsDB
+
+LevelStats.lua
